@@ -146,8 +146,8 @@ class HalamanUtamaBanking extends StatelessWidget {
                   SizedBox(height: 8),
                   ListTile(
                     leading: Icon(Icons.discount, color: Color(0xFF0066CC)),
-                    title: Text('Cashback 10% untuk Transfer Antar Bank'),
-                    subtitle: Text('Berlaku hingga 30 April 2026'),
+                    title: Text('Cashback 15% untuk Transfer Antar Bank'),
+                    subtitle: Text('Berlaku hingga 30 April 2027'),
                   ),
                   ListTile(
                     leading: Icon(Icons.flight, color: Color(0xFF0066CC)),
