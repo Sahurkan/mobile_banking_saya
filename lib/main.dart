@@ -92,7 +92,7 @@ class HalamanUtamaBanking extends StatelessWidget {
                   ),
                   SizedBox(height: 4),
                   Text(
-                    'Rp 12.500.000',
+                    'Rp 200.500.000',
                     style: TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.bold),
                   ),
                 ],
